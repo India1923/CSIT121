@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TV Shows Feedback Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="tierlist.html">TV Shows Tier List</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <h1>TV Shows Feedback Form</h1>
+    <h2>Tell Me What You Think About My Rankings</h2>
+    <form>
+        <p>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name">
+        </p>
+        <p>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+            <label for="comments">Comments</label>
+            <textarea id="comments" name="comments"></textarea>
+        </p>
+        <p>
+            <label for="favorite">Which TV show is your favorite?</label>
+            <select id="favorite" name="favorite">
+                <option value="beautyinblack">Beauty in Black</option>
+                <option value="from">From</option>
+                <option value="thechi">The Chi</option>
+                <option value="thedrop">The Drop</option>
+                <option value="power">Power</option>
+                <option value="allamerican">All American</option>
+            </select>
+        </p>
+        <p>Do you agree with my TV show rankings?</p>
+        <p>
+            <input type="radio" id="yes" name="agree" value="yes">
+            <label for="yes">Yes</label>
+            <input type="radio" id="no" name="agree" value="no">
+            <label for="no">No</label>
+        </p>
+        <p>Which Tv shows have you watched</p>
+        <p>
+            <input type="checkbox" id="from" name="shows" value="From">
+            <label for="from">From</label>
+            <input type="checkbox" id="power" name="shows" value="Power">
+            <label for="power">Power</label>
+            <input type="checkbox" id="chi" name="shows" value="The Chi">
+            <label for="chi">The Chi</label>
+        </p>
+        <p>
+            <button type="submit">Submit</button>
+        </p>
+    </form>
+    
+</body>
+</html>
